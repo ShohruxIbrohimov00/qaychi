@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "TXN-Texnik xizmat nazorati tizimi",
+  "short_name": "TXN",
+  "description": "Texnik xizmat nazorati tizimi: topshiriqlar, smena, reglamentlar, dalolatnomalar",
+  "lang": "uz",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Topshiriqlar jurnali", "short_name": "Jurnal", "url": "/journal/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Barcha ishlar (kiosk)", "short_name": "Barcha ishlar", "url": "/barchaishlar/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Chilangar kabineti", "short_name": "Kabinet", "url": "/ishchi/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "TXK rejalashtirish", "short_name": "Monitoring", "url": "/monitoring/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

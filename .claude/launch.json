@@ -1,0 +1,22 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jurnal-backend",
+      "runtimeExecutable": "D:\\jurnal.mkb.dev\\backend\\myenv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "8010"],
+      "cwd": "D:\\jurnal.mkb.dev\\backend",
+      "port": 8010,
+      "url": "http://localhost:8010"
+    },
+    {
+      "name": "jurnal-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "-p", "3001"],
+      "cwd": "D:\\jurnal.mkb.dev\\frontend",
+      "env": { "NEXT_PUBLIC_API_URL": "http://127.0.0.1:8010", "BACKEND_URL": "http://127.0.0.1:8010" },
+      "port": 3001,
+      "url": "http://localhost:3001"
+    }
+  ]
+}

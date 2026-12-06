@@ -1,0 +1,1 @@
+"""Pydantic sxemalar. Importlar modul bo'yicha: `from app.schemas.act import ActOut`."""

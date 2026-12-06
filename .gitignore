@@ -1,0 +1,33 @@
+﻿# secrets / env
+.env
+.env.*
+!.env.example
+# databases & backups
+*.db
+*.db-shm
+*.db-wal
+*.db.bak*
+*.sqlite*
+_archive_*/
+_backup_*/
+_server_db/
+backups/
+# python
+__pycache__/
+*.py[cod]
+myenv/
+venv/
+.venv/
+# node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+# misc
+logs/
+backend/uploads/
+.idea/
+.vscode/
+*.pem
+*.key
+.git_nested_bak/

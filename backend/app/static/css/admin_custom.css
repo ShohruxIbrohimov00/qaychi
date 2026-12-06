@@ -1,0 +1,133 @@
+/* static/css/admin_custom.css */
+
+/* 1. Chap sidebar umumiy dizayni */
+.navbar-vertical.navbar-expand-lg {
+    width: 270px !important;
+    background: #111827 !important; /* Zamonaviy to'q slate rang */
+    border-right: 1px solid #1f2937 !important;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* 2. Logo va Tizim nomi */
+.navbar-brand {
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    color: #f9fafb !important;
+    letter-spacing: 0.5px;
+    padding: 18px 16px !important;
+    border-bottom: 1px solid #1f2937 !important;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* 3. Kategoriyalar sarlavhasi (Masalan: Xavfsizlik, Transport, Kadrlar...) */
+.navbar-vertical .nav-item .nav-link-title {
+    font-size: 0.92rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.3px;
+}
+
+.navbar-vertical .nav-link {
+    color: #9ca3af !important;
+    padding: 10px 14px !important;
+    margin: 3px 10px !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.navbar-vertical .nav-link:hover {
+    color: #ffffff !important;
+    background: rgba(59, 130, 246, 0.15) !important; /* Yengil ko'k tus */
+    transform: translateX(3px);
+}
+
+/* 4. Faol (Active) turgan menyu elementi */
+.navbar-vertical .nav-item.active .nav-link,
+.navbar-vertical .dropdown-item.active {
+    color: #ffffff !important;
+    background: #2563eb !important; /* Aniq ko'k aksent */
+    font-weight: 600 !important;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.35) !important;
+}
+
+/* 5. Ochiladigan ichki menyular (Dropdown / Submenu) */
+.navbar-vertical .dropdown-menu {
+    background: #0f172a !important; /* Ichki menyu foni biroz quyuqroq */
+    border: 1px solid #1e293b !important;
+    border-radius: 8px !important;
+    padding: 6px !important;
+    margin: 4px 10px !important;
+}
+
+.navbar-vertical .dropdown-item {
+    color: #cbd5e1 !important;
+    font-size: 0.88rem !important;
+    padding: 8px 12px !important;
+    border-radius: 6px !important;
+    transition: all 0.15s ease !important;
+}
+
+.navbar-vertical .dropdown-item:hover {
+    background: #1e293b !important;
+    color: #38bdf8 !important; /* Neon havorang yozuv */
+    padding-left: 16px !important; /* Yengil siljish effekti */
+}
+
+/* 6. Ikonkalar (FontAwesome) */
+.navbar-vertical .nav-link i,
+.navbar-vertical .nav-link svg {
+    font-size: 1.1rem !important;
+    margin-right: 8px !important;
+    color: #60a5fa !important; /* Ikonkalar yorqin ko'k */
+}
+
+/* 7. Asosiy o'ng taraf kontent va jadval maydoni */
+.page-wrapper {
+    margin-left: 270px !important;
+    background-color: #f8fafc !important; /* Toza yengil kulrang fon */
+}
+
+/* Sarlavha paneli */
+.page-header {
+    background: #ffffff !important;
+    padding: 20px 24px !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    margin-bottom: 20px !important;
+}
+
+/* Jadval sarlavhalari (TableHeader) */
+.table thead th {
+    background-color: #f1f5f9 !important;
+    color: #334155 !important;
+    font-weight: 700 !important;
+    font-size: 0.82rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    border-bottom: 2px solid #cbd5e1 !important;
+    padding: 12px 14px !important;
+}
+
+/* Jadval qatorlari */
+.table tbody td {
+    padding: 12px 14px !important;
+    vertical-align: middle !important;
+    font-size: 0.9rem !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8fafc !important;
+}
+
+/* Asosiy "+ New" va "Export" tugmalari */
+.btn-primary {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+    border-radius: 6px !important;
+    font-weight: 500 !important;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25) !important;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8 !important;
+}
